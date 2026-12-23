@@ -14,6 +14,8 @@ only; no real funds are traded.
 
 ## Strategy
 
+Small base positions, buying oversold dips and trimming strength.
+
 Holds a small 6% base position in every symbol, raises a symbol to 22% when its price is stretched far below its trailing 24h mean (z-score below -1.5, a capitulation dip), and trims
 to 2% when stretched above it (z above 0.4). Targets recompute every 6 hourly bars with a 6%-of-equity rebalancing band, so the bot stays mostly in cash and only leans into dislocations.
 
