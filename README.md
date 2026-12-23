@@ -2,9 +2,9 @@
 
 A deterministic paper-trading bot for hourly Solana bars.
 
-![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)
-![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ssjeje998-afk/clean-hourly-solana-dec23/rank.svg)
-![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ssjeje998-afk/clean-hourly-solana-dec23/reward.svg)
+[![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
+[![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ssjeje998-afk/clean-hourly-solana-dec23/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998/leaderboard)
+[![reward](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ssjeje998-afk/clean-hourly-solana-dec23/reward.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
 
 Entry for the make.fun bounty [Clean Hourly Solana Paper Bot Benchmark (Dec 22)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998):
 a deterministic paper-trading bot on the `solana-bars-1h` template (hourly
