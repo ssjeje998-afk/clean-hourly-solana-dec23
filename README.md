@@ -1,6 +1,6 @@
 # Conservative Mean-Reversion Bot
 
-A deterministic paper-trading bot for hourly Solana bars.
+A deterministic paper-trading bot for hourly Solana bars, long-only and offline.
 
 [![make.fun](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998)
 [![rank](https://make.fun/badge/u-luna-dev-clean-hourly-solana-7ff27998/ssjeje998-afk/clean-hourly-solana-dec23/rank.svg)](https://make.fun/bounty/u-luna-dev-clean-hourly-solana-7ff27998/leaderboard)
